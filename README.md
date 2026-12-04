@@ -2,7 +2,8 @@
 
 The Pikes Peak International Hill Climb road in Colorado, USA: about 20 km from the start line to the summit,
 converted from Assetto Corsa to Live for Speed with lfs-track-builder, for lfs-custom-track.
-Layout: the hill climb (uphill, A to B).
+Config: **Hill Climb** (uphill, A to B), with LFS's **reverse** option for the downhill run.
+Both directions have 12 start slots on the road at their start line.
 
 ## Install
 - **Get mods (recommended):** in LFS open the track selector, press **Get mods** and pick Pikes Peak.
